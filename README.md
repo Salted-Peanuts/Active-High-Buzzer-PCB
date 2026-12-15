@@ -1,6 +1,8 @@
-# Active Buzzer
+# SpiteBuzzer – Active-High GPIO Buzzer Module
 
-I built this little active-high buzzer board for my [KOTH Timer](https://github.com/Salted-Peanuts/KOTH-Timer) after getting frustrated with store bought modules. I wanted a GPIO pin to do exactly what you'd expect. Set it HIGH and the buzzer sounds. Set it LOW and it stops.
+SpiteBuzzer is a through-hole active buzzer module for microcontroller GPIO. Set the signal pin HIGH for a steady tone, or LOW for silence.
+
+I built it for my [Arduino Nano ESP32 KOTH Timer](https://github.com/Salted-Peanuts/KOTH-Timer) after getting frustrated with store-bought buzzer modules. The back of the PCB reads “Made in anger. An overkill solution to a silly problem.”
 
 The prototype circuit is tested and working. I'm waiting on the first v1.0 PCBs and will add photos once I've assembled one.
 
