@@ -1,6 +1,6 @@
 # Active Buzzer
 
-I built this little active-high buzzer board for my [KOTH Timer](https://github.com/Salted-Peanuts/KOTH-Timer) after getting an active-low buzzer module. I wanted a GPIO pin to do exactly what you'd expect. Set it HIGH and the buzzer sounds. Set it LOW and it stops.
+I built this little active-high buzzer board for my [KOTH Timer](https://github.com/Salted-Peanuts/KOTH-Timer) after getting frustrated with store bought modules. I wanted a GPIO pin to do exactly what you'd expect. Set it HIGH and the buzzer sounds. Set it LOW and it stops.
 
 The prototype circuit is tested and working. I'm waiting on the first v1.0 PCBs and will add photos once I've assembled one.
 
@@ -12,11 +12,11 @@ With the component side facing you and the header at the bottom, the pads read *
 
 | Header marking | J1 pin | Connect to |
 | --- | --- | --- |
-| V | 3 | Buzzer supply. I used 3.3 V on the prototype. |
+| V | 3 | Buzzer supply. I used both 3.3 V and 5 v on the prototype (ensure you're using an appropriate buzzer for the voltage). |
 | S | 2 | Microcontroller GPIO. HIGH turns the buzzer on. |
 | G | 1 | Common ground with the microcontroller. |
 
-The PCB is marked **3.3 V – 5 V**. Choose the supply to suit the buzzer you fit.
+The PCB is marked **3.3 V – 5 V**. Choose the supply to suit the buzzer you fit. A 5v buzzer component can be installed and used at 3.3v. 
 
 ## Hardware
 
