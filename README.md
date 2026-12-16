@@ -1,6 +1,6 @@
-# SpiteBuzzer – Active-High GPIO Buzzer Module
+# Active-High Buzzer PCB
 
-SpiteBuzzer is a through-hole active buzzer module for microcontroller GPIO. Set the signal pin HIGH for a steady tone, or LOW for silence.
+A through-hole active buzzer module controlled by one microcontroller GPIO pin. Set the signal pin HIGH for a steady tone, or LOW for silence.
 
 I built it for my [Arduino Nano ESP32 KOTH Timer](https://github.com/Salted-Peanuts/KOTH-Timer) after getting frustrated with store-bought buzzer modules. The back of the PCB reads “Made in anger. An overkill solution to a silly problem.”
 
