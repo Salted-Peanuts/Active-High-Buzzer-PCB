@@ -2,7 +2,7 @@
 
 A through-hole active buzzer module controlled by one microcontroller GPIO pin. Set the signal pin HIGH for a steady tone, or LOW for silence.
 
-I built it for my [Arduino Nano ESP32 KOTH Timer](https://github.com/Salted-Peanuts/KOTH-Timer) after getting frustrated with store-bought buzzer modules. The back of the PCB reads “Made in anger. An overkill solution to a silly problem.”
+I built it for my [Arduino Nano ESP32 KOTH Timer](https://github.com/Salted-Peanuts/KOTH-Timer) after getting frustrated with inconsistent store-bought buzzer modules. 
 
 The prototype circuit is tested and working. I'm waiting on the first v1.0 PCBs and will add photos once I've assembled one.
 
@@ -34,6 +34,10 @@ The 22 × 32 mm, two-layer board uses through-hole parts and has one 3.2 mm moun
 | J1 | 1 × 3 pin header, 2.54 mm pitch | Power, signal and ground |
 
 [Download the v1.0 fabrication ZIP](fabrication/buzzer-cust.kicad_pcb.zip) for the Gerbers, drill files and PCBWay manufacturing exports.
+
+## Arduino IDE
+
+No additional libraries are required. The active buzzer generates its own tone. Configure the GPIO connected to **S** as an `OUTPUT` with `pinMode()`, then use `digitalWrite()` to set it `HIGH` for sound or `LOW` for silence.
 
 ## Licence
 
