@@ -35,14 +35,6 @@ The 22 × 32 mm, two-layer board uses six through-hole parts. The central 3.2 mm
 | D1 | 1N4004, DO-41 | Flyback diode across the buzzer, band towards V |
 | J1 | 1 × 3 pin header, 2.54 mm pitch | Power, signal and ground |
 
-## Assembly
-
-| Component side | Back of the board |
-| --- | --- |
-| ![Bare PCB showing buzzer polarity, diode stripe and V S G pin order](images/front.webp) | ![Rear silkscreen showing the voltage range and active-high trigger](images/back.webp) |
-
-Match the buzzer’s positive lead to **+** and the band on D1 to the stripe on the PCB. Check the BC337 pinout before soldering. When I fitted it backwards on the prototype, the buzzer still worked but was much quieter.
-
 [View the Gerber preview](images/pcb-preview.png) or [download the v1.0 fabrication ZIP](fabrication/buzzer-cust.kicad_pcb.zip) for the Gerbers, drill files and PCBWay manufacturing exports.
 
 ## Arduino IDE
