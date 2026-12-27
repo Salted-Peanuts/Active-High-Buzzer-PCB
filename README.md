@@ -1,12 +1,14 @@
 # Active-High Buzzer PCB
 
-A through-hole active buzzer module controlled by one microcontroller GPIO pin. Set the signal pin HIGH for a steady tone, or LOW for silence.
+A three-wire active buzzer module for Arduino, ESP32 and other microcontrollers. One GPIO controls the sound. Set it HIGH for a steady tone or LOW for silence.
 
 I designed this module after finding that some off-the-shelf buzzers switched on when I pulled the signal LOW. I wanted a board I could hand solder that would sound when the signal went HIGH.
 
 **Build status** — I’ve assembled and tested the v1.0 PCB. It works as designed.
 
-![Gerber preview of the bare PCB, showing the component side on the left and the rear silkscreen on the right](images/pcb-preview.png)
+| Assembled v1.0 module | Installed with one M3 screw |
+| --- | --- |
+| ![Blue buzzer PCB with a BC337 driver and right-angle header](images/assembled.webp) | ![Buzzer mounted in an enclosure with the three-wire cable connected](images/installed.webp) |
 
 ## Wiring
 
@@ -22,7 +24,7 @@ I tested the prototype circuit at both **3.3 V and 5 V**. If you plan to run a n
 
 ## Hardware
 
-The 22 × 32 mm, two-layer board uses six through-hole parts. The M3 entry in the PCBWay parts export is a 3.2 mm mounting hole connected to ground.
+The 22 × 32 mm, two-layer board uses six through-hole parts. The central 3.2 mm mounting hole takes an M3 screw and is connected to ground. I fitted a right-angle header so the cable runs parallel to the board.
 
 | Ref | Part | Role |
 | --- | --- | --- |
@@ -33,7 +35,15 @@ The 22 × 32 mm, two-layer board uses six through-hole parts. The M3 entry in th
 | D1 | 1N4004, DO-41 | Flyback diode across the buzzer, band towards V |
 | J1 | 1 × 3 pin header, 2.54 mm pitch | Power, signal and ground |
 
-[Download the v1.0 fabrication ZIP](fabrication/buzzer-cust.kicad_pcb.zip) for the Gerbers, drill files and PCBWay manufacturing exports.
+## Assembly
+
+| Component side | Back of the board |
+| --- | --- |
+| ![Bare PCB showing buzzer polarity, diode stripe and V S G pin order](images/front.webp) | ![Rear silkscreen showing the voltage range and active-high trigger](images/back.webp) |
+
+Match the buzzer’s positive lead to **+** and the band on D1 to the stripe on the PCB. Check the BC337 pinout before soldering. When I fitted it backwards on the prototype, the buzzer still worked but was much quieter.
+
+[View the Gerber preview](images/pcb-preview.png) or [download the v1.0 fabrication ZIP](fabrication/buzzer-cust.kicad_pcb.zip) for the Gerbers, drill files and PCBWay manufacturing exports.
 
 ## Arduino IDE
 
