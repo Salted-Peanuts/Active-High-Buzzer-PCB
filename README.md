@@ -35,7 +35,9 @@ The 22 × 32 mm, two-layer board uses six through-hole parts. The central 3.2 mm
 | D1 | 1N4004, DO-41 | Flyback diode across the buzzer, band towards V |
 | J1 | 1 × 3 pin header, 2.54 mm pitch | Power, signal and ground |
 
-[View the Gerber preview](images/pcb-preview.png) or [download the v1.0 fabrication ZIP](fabrication/buzzer-cust.kicad_pcb.zip) for the Gerbers, drill files and PCBWay manufacturing exports.
+![Gerber preview of the v1.0 buzzer PCB showing the component side on the left and rear silkscreen on the right](images/pcb-preview.png)
+
+[Download the v1.0 fabrication ZIP](fabrication/buzzer-cust.kicad_pcb.zip) for the Gerbers, drill files and PCBWay manufacturing exports.
 
 ## Arduino IDE
 
